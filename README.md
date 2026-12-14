@@ -1,6 +1,6 @@
 # VOIMA 简体中文汉化补丁
 
-> **警告！v0.2.0版本之后的源代码请前往 [Release 页面](https://github.com/NobodySandwich/voima-zh/releases) 下载！**
+> **警告！警告！警告！v0.2.0版本之后的源代码请前往 [Release 页面](https://github.com/NobodySandwich/voima-zh/releases) 下载！**
 > 目前源代码属v0.1.6版本
 
 这是一个针对独立游戏 VOIMA 的民间独立中文汉化补丁，采用GPL-3.0协议。
